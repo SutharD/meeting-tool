@@ -1,0 +1,2 @@
+# meeting-tool
+Meeting Copilot
